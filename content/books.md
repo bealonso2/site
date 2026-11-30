@@ -3,7 +3,7 @@ title: books
 tags: slash
 permalink: /books/
 date: 2026-10-15
-updated: 2026-11-24T18:51:09-05:00
+updated: 2026-11-30T18:24:05-05:00
 ---
 
 ---
@@ -14,10 +14,11 @@ I'm in search of East of Eden, Notes from  Underground, and Crime and Punishment
 
 ---
 
-| Title | Author | Finished | Rating |
+| Title | Author | Finished | Rating (Max ★★★) |
 |---|---|---|---|
-| Do Androids Dream of Electric Sheep? | Phillip K. Dick |  |  |
-| Walkable City: How Downtown Can Save America, One Step at a Time | Jeff Speck | 2026-11-22 | ★★★ |
+| A Christmas Carol and other Christmas Stories | Charles Dickens |  |  |
+| Do Androids Dream of Electric Sheep? | Phillip K. Dick | 2026-11-29 | ★★ |
+| Walkable City: How Downtown Can Save America, One Step at a Time | Jeff Speck | 2026-11-22 | ★★ |
 | The Autobiography of Benjamin Franklin | Benjamin Franklin | 2026-11-14 |  |
 | The Man in the High Castle | Phillip K. Dick | 2026-10-23 |  |
 | Biological War: A Scenario | Annie Jacobsen | 2026-10-11 |  |
@@ -48,23 +49,23 @@ I'm in search of East of Eden, Notes from  Underground, and Crime and Punishment
 | When the Heavens Went on Sale: The Misfits and Geniuses Racing to Put Space Within Reach ― A Space Industry History | Ashlee Vance | 2025-02-07 |  |
 | Death's End | Liu Cixin | 2025-01-06 |  |
 | Show Your Work!: 10 Ways to Share Your Creativity and Get Discovered | Austin Kleon | 2024-12-25 |  |
-| The Dark Forest | Liu Cixin | 2024-12-21 | ★★★★★ |
-| Deep Work: Rules for Focused Success in a Distracted World | Cal Newport | 2024-12-14 | ★★★★★ |
+| The Dark Forest | Liu Cixin | 2024-12-21 | ★★★ |
+| Deep Work: Rules for Focused Success in a Distracted World | Cal Newport | 2024-12-14 | ★★★ |
 | Keep Going: 10 Ways to Stay Creative in Good Times and Bad | Austin Kleon | 2024-12-03 |  |
 | The Three-Body Problem | Liu Cixin | 2024-12-01 |  |
-| Feel-Good Productivity: How to Do More of What Matters to You | Ali Abdaal | 2024-11-16 | ★★★★★ |
+| Feel-Good Productivity: How to Do More of What Matters to You | Ali Abdaal | 2024-11-16 | ★★★ |
 | The Signal and the Noise: Why So Many Predictions Fail—But Some Don't | Nate Silver | 2024-11-03 |  |
 | Steal Like an Artist: 10 Things Nobody Told You About Being Creative | Austin Kleon | 2024-08-12 |  |
-| Nuclear War: A Scenario | Annie Jacobsen | 2024-05-22 | ★★★★★ |
+| Nuclear War: A Scenario | Annie Jacobsen | 2024-05-22 | ★★★ |
 | The Power of Moments: Why Certain Moments Have Extraordinary Impact | Chip Heath | 2024-05-14 |  |
 | What If?: Serious Scientific Answers to Absurd Hypothetical Questions | Randall Munroe | 2024-05-11 |  |
-| The Storyteller: Tales of Life and Music | Dave Grohl | 2024-05-05 | ★★★★★ |
+| The Storyteller: Tales of Life and Music | Dave Grohl | 2024-05-05 | ★★★ |
 | A Clash of Kings | George R.R. Martin | 2024-04-30 |  |
 | The Little Book of Deep Learning | François Fleuret | 2024-01-08 |  |
 | The Numbers Game: Why Everything You Know About Soccer Is Wrong | David Sally | 2023-12-31 |  |
 | A Game of Thrones | George R.R. Martin | 2023-12-21 |  |
 | The Andromeda Evolution | Michael Crichton | 2023-10-09 |  |
-| Project Hail Mary | Andy Weir | 2023-09-20 | ★★★★★ |
+| Project Hail Mary | Andy Weir | 2023-09-20 | ★★★ |
 | Life Time | Russell Foster | 2023-07-29 |  |
 | Working Hard, Hardly Working: How to achieve more, stress less and feel fulfilled | Grace Beverley | 2023-05-28 |  |
 | Building a Second Brain: A Proven Method to Organize Your Digital Life and Unlock Your Creative Potential | Tiago Forte | 2023-04-26 |  |
