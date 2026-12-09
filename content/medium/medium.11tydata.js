@@ -1,7 +1,7 @@
-// Archived posts imported from Medium. Excluded from all collections (not on /, /all/,
-// /feed.xml, or /sitemap.xml) and marked noindex. Accessible by direct link at /medium/<slug>/.
+// Archived posts imported from Medium. Marked noindex (so excluded from /sitemap.xml)
+// and tagged "medium" instead of "posts" (so not on /, /all/, or /feed.xml).
 export default {
   layout: "medium-post.liquid",
-  eleventyExcludeFromCollections: true,
+  tags: ["medium"],
   noindex: true,
 };
