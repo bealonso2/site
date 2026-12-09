@@ -1,0 +1,8 @@
+---
+layout: base.liquid
+bodyClass: post
+---
+<h1>{{ title }}</h1>
+<p><i><time datetime="{{ page.date | isoDate }}">{{ page.date | bearDate }}</time> · Originally published on Medium</i></p>
+{{ content }}
+<p><a href="mailto:{{ site.email }}?subject=Re: {{ title | escape }}">Reply via email</a></p>

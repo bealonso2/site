@@ -49,4 +49,4 @@ When I'm bored, I'm far more likely to sit down and:
 
 While these activities aren't as _instantly_ gratifying as watching a short form video, these activities bring long-lasting joy and fulfillment that are extremely gratifying in retrospect.
 
-[^dumb-phone-note]: [My old article on how to turn your iPhone into a "dumb phone"](https://medium.com/@thebrianalonso/a-guide-to-making-your-iphone-dumb-again-ed8a66cf6f10)
+[^dumb-phone-note]: [My old article on how to turn your iPhone into a "dumb phone"](/medium/a-guide-to-making-your-iphone-dumb-again/)
