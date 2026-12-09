@@ -2,12 +2,18 @@
 permalink: /feedbackless-feed/
 title: Feedbackless Feed
 date: 2025-06-12T20:34:00+00:00
-updated: 2026-09-12T09:23:00-04:00
+updated: 2026-12-08T19:47:18-05:00
 ---
 
 # Feedbackless Feed
 
 _<small>A distraction-free space to share atomic thoughts, as I have them.</small>_
+
+---
+
+Long-term games with long-term people.
+
+<small>19:45 • 8 December 2026</small>
 
 ---
 
