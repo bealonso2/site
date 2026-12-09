@@ -209,14 +209,11 @@ ul.blog-posts li a:visited {
     }
 }
 
-img.invertible {
-  transition: filter 0.3s ease;
-}
-
-@media (prefers-color-scheme: dark) {
-  img.invertible {
-    filter: invert(1) hue-rotate(180deg);
-  }
+.crest svg {
+    width: 80px;
+    height: 80px;
+    display: inline-block;
+    color: var(--text-color);
 }
 
 

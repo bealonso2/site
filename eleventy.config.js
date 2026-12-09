@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import pluginRss from "@11ty/eleventy-plugin-rss";
 import markdownItAnchor from "markdown-it-anchor";
 import markdownItFootnote from "markdown-it-footnote";
@@ -30,6 +31,11 @@ const rfc3339InSiteTimezone = new Intl.DateTimeFormat("en-CA", {
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("content/img");
   eleventyConfig.addPassthroughCopy("content/styles");
+
+  // Inline an SVG from content/ directly into HTML so it inherits CSS currentColor (e.g. var(--text-color)).
+  eleventyConfig.addShortcode("inlineSvg", (filePath) =>
+    readFileSync(new URL(`./content/${filePath}`, import.meta.url), "utf8").trim()
+  );
 
   // Footnotes, and heading ids (`## Work` gets id="work") so #links to sections work.
   eleventyConfig.amendLibrary("md", (md) => {
