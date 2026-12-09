@@ -2,8 +2,13 @@
 layout: base.liquid
 bodyClass: page
 ---
-{%- comment -%} Pages tagged `slash` (slash pages like /about) get their title as a "/about" heading. {%- endcomment %}
+{%- comment -%} Pages tagged `slash` (slash pages like /about) get a "/title" heading and an "Updated" date (opt out with `showUpdated: false`; non-slash pages can opt in with `showUpdated: true`). {%- endcomment %}
 {%- if tags contains "slash" %}
 <h1 id="{{ title | slugify }}">/{{ title }}</h1>
+{%- if showUpdated != false and updated %}
+<p><i>Updated <time datetime="{{ updated | isoDate }}"><i>{{ updated | bearDate }}</i></time></i></p>
+{%- endif %}
+{%- elsif showUpdated and updated %}
+<p><i>Updated <time datetime="{{ updated | isoDate }}"><i>{{ updated | bearDate }}</i></time></i></p>
 {%- endif %}
 {{ content }}

@@ -6,8 +6,6 @@ date: 2025-08-23T15:42:00+00:00
 updated: 2025-08-25
 ---
 
-_Updated {{ updated | bearDate }}_
-
 This page outlines the ideas I am aiming to work on in the future. See what I'm doing [now](/now) and [about](/about) how I got here.
 
 If any ideas standout as interesting to you, [contact me](/contact), and let's talk or collaborate :)

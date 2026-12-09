@@ -3,7 +3,7 @@ layout: base.liquid
 bodyClass: post
 ---
 <h1>{{ title }}</h1>
-<p><i><time datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | bearDate }}</time></i></p>
+<p><i><time datetime="{{ page.date | isoDate }}">{{ page.date | bearDate }}</time></i></p>
 {{ content }}
 <p><a href="mailto:{{ site.email }}?subject=Re: {{ title | escape }}">Reply via email</a></p>
 <p class="tags">

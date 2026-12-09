@@ -8,7 +8,7 @@ eleventyExcludeFromCollections: true
   {%- for page in collections.all %}
   <url>
     <loc>{{ site.url }}{{ page.url }}</loc>
-    <lastmod>{{ page.data.updated | dateToRfc3339 }}</lastmod>
+    <lastmod>{{ (page.data.updated or page.date) | siteRfc3339 }}</lastmod>
   </url>
   {%- endfor %}
 </urlset>

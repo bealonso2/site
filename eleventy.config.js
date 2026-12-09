@@ -9,7 +9,23 @@ const inSiteTimezone = new Intl.DateTimeFormat("en-GB", { ...formatOptions, time
 // YAML reads a date with no time (`2026-10-15`) as midnight UTC. Show those as the
 // calendar date written, rather than shifting them to the previous day.
 const asWritten = new Intl.DateTimeFormat("en-GB", { ...formatOptions, timeZone: "UTC" });
+const isoOptions = { year: "numeric", month: "2-digit", day: "2-digit" };
+const isoInSiteTimezone = new Intl.DateTimeFormat("en-CA", { ...isoOptions, timeZone: site.timezone });
+const isoAsWritten = new Intl.DateTimeFormat("en-CA", { ...isoOptions, timeZone: "UTC" });
 const isDateOnly = (d) => d.getUTCHours() === 0 && d.getUTCMinutes() === 0 && d.getUTCSeconds() === 0 && d.getUTCMilliseconds() === 0;
+
+// RFC 3339 timestamp in site.timezone, e.g. "2026-11-30T21:08:23-05:00".
+const rfc3339InSiteTimezone = new Intl.DateTimeFormat("en-CA", {
+  timeZone: site.timezone,
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+  hour: "2-digit",
+  minute: "2-digit",
+  second: "2-digit",
+  hourCycle: "h23",
+  timeZoneName: "longOffset",
+});
 
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("content/img");
@@ -28,8 +44,26 @@ export default function (eleventyConfig) {
     return `${parts.day} ${parts.month}, ${parts.year}`;
   });
 
-  // Provides the htmlToAbsoluteUrls and dateToRfc3339 filters used in feed.njk and sitemap.njk.
+  // "2026-04-01" in site.timezone (used for <time datetime="...">, independent of build server TZ).
+  eleventyConfig.addFilter("isoDate", (value) => {
+    const date = new Date(value);
+    const format = isDateOnly(date) ? isoAsWritten : isoInSiteTimezone;
+    const parts = Object.fromEntries(format.formatToParts(date).map((p) => [p.type, p.value]));
+    return `${parts.year}-${parts.month}-${parts.day}`;
+  });
+
+  // Provides the htmlToAbsoluteUrls filter used in feed.njk.
   eleventyConfig.addPlugin(pluginRss);
+
+  // Format RFC 3339 dates in site.timezone (e.g. -05:00 / -04:00) instead of UTC `Z`.
+  // Date-only values stay as UTC midnight so they don't shift to the previous calendar day.
+  eleventyConfig.addFilter("siteRfc3339", (value) => {
+    const date = new Date(value);
+    if (isDateOnly(date)) return date.toISOString().replace(/\.\d{3}Z$/, "Z");
+    const parts = Object.fromEntries(rfc3339InSiteTimezone.formatToParts(date).map((p) => [p.type, p.value]));
+    const offset = parts.timeZoneName === "GMT" ? "+00:00" : parts.timeZoneName.replace("GMT", "");
+    return `${parts.year}-${parts.month}-${parts.day}T${parts.hour}:${parts.minute}:${parts.second}${offset}`;
+  });
 
   return {
     dir: { input: "content" },

@@ -8,8 +8,6 @@ updated: 2026-12-09T15:50:10-05:00
 
 ## Ranking Every Album I Physically Own
 
-_Updated {{ updated }}_
-
 A horrible experiment where I attempt to rank music across genre, listening sessions, and mediums (CDs and vinyl).
 
 Format: `Ranking. Song - Artist (ranking at time of listening)`

@@ -6,8 +6,6 @@ date: 2025-08-23T14:56:00+00:00
 updated: 2025-08-23T14:56:00+00:00
 ---
 
-_Updated {{ updated | bearDate }}_
-
 By day, I am an aerospace structural engineer—my childhood dream job.
 
 But as I've entered adulthood, I have spent so much time reflecting on how I want to spend my life. I keep coming back to two themes:

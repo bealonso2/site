@@ -12,7 +12,7 @@ eleventyExcludeFromCollections: true
   <link href="{{ site.url }}/"/>
   {#- The feed's last change is the newest `updated:` of any post. -#}
   {%- set newest = collections.posts | sort(true, false, "data.updated") | first %}
-  <updated>{{ newest.data.updated | dateToRfc3339 }}</updated>
+  <updated>{{ newest.data.updated | siteRfc3339 }}</updated>
   <id>{{ site.url }}/</id>
   <author>
     <name>{{ site.title }}</name>
@@ -23,8 +23,8 @@ eleventyExcludeFromCollections: true
   <entry>
     <title>{{ post.data.title }}</title>
     <link href="{{ absolutePostUrl }}"/>
-    <published>{{ post.date | dateToRfc3339 }}</published>
-    <updated>{{ post.data.updated | dateToRfc3339 }}</updated>
+    <published>{{ post.date | siteRfc3339 }}</published>
+    <updated>{{ post.data.updated | siteRfc3339 }}</updated>
     <id>{{ absolutePostUrl }}</id>
     <content type="html">{{ post.content | htmlToAbsoluteUrls(absolutePostUrl) }}</content>
   </entry>
