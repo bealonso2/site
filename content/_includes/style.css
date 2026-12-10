@@ -6,8 +6,6 @@
     --background-color: #fff;
     --heading-color: #000000;
     --text-color: #000000;
-    --link-color: #000000;
-    --visited-color: rgba(0, 0, 0, 0.8);
     --code-background-color: #f2f2f2;
     --code-color: #222;
     --blockquote-color: #222;
@@ -15,19 +13,17 @@
 
 @media (prefers-color-scheme: dark) {
     :root {
-  --background-color: #131517;
-  --heading-color: #ffffff;
-  --text-color: #ffffff;
-  --link-color: #ffffff;
-  --visited-color: #ffffff;
-  --code-background-color: #000;
-  --code-color: #ddd;
-  --blockquote-color: #ccc;
+        --background-color: #131517;
+        --heading-color: #ffffff;
+        --text-color: #ffffff;
+        --code-background-color: #000;
+        --code-color: #ddd;
+        --blockquote-color: #ccc;
     }
 
     header,
     footer {
-  border-color: #ffffff !important;
+        border-color: #ffffff !important;
     }
 
 }
@@ -57,7 +53,6 @@ h6 {
 }
 
 a {
-    color: var(--link-color);
     cursor: pointer;
     text-decoration: none;
     transition: 0.3s;
@@ -65,8 +60,8 @@ a {
 
 a:hover {
     text-decoration: none;
-    color: white !important;
-    background: #000000;
+    color: var(--background-color) !important;
+    background: var(--text-color);
 }
 
 main a {
@@ -112,7 +107,8 @@ main {
 }
 
 table {
-    width: 100%;
+    display: block;
+    overflow-x: auto;
 }
 
 hr {
@@ -144,6 +140,15 @@ footer {
     text-align: center;
     border-top: 2px solid #000000;
     margin-top: 40px;
+}
+
+footer a {
+    color: var(--text-color);
+    text-decoration: underline;
+}
+
+footer a:hover {
+    text-decoration: none;
 }
 
 .title:hover {
@@ -189,10 +194,6 @@ ul.blog-posts li {
 
 ul.blog-posts li span {
     flex: 0 0 130px;
-}
-
-ul.blog-posts li a:visited {
-    color: var(--visited-color);
 }
 
 @media only screen and (max-width:767px) {
