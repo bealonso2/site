@@ -3,7 +3,7 @@ title: books
 tags: slash
 permalink: /books/
 date: 2026-10-15
-updated: 2026-11-30T18:24:05-05:00
+updated: 2026-12-24T15:40:28-05:00
 ---
 
 ---
@@ -16,7 +16,8 @@ I'm in search of East of Eden, Notes from  Underground, and Crime and Punishment
 
 | Title | Author | Finished | Rating (Max ★★★) |
 |---|---|---|---|
-| A Christmas Carol and other Christmas Stories | Charles Dickens |  |  |
+| Dune | Frank Herbert |  |  |
+| A Christmas Carol and other Christmas Stories | Charles Dickens | 2026-12-24 | ★★ |
 | Do Androids Dream of Electric Sheep? | Phillip K. Dick | 2026-11-29 | ★★ |
 | Walkable City: How Downtown Can Save America, One Step at a Time | Jeff Speck | 2026-11-22 | ★★ |
 | The Autobiography of Benjamin Franklin | Benjamin Franklin | 2026-11-14 |  |
